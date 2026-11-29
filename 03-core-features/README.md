@@ -9,4 +9,4 @@ Included Workflows
 03-core-features--05-environment-variables.yaml – explains variable scoping at workflow, job and step level.
 03-core-features--06-passing-data.yaml – passes data between jobs using job outputs and environment variables.
 03-core-features--07-secrets-and-variables.yaml – demonstrates injecting secrets and variables from both the repository and environments.
-See the filters directory for sample files that are used by the triggers and filters workflow.
+See the filters directory for sample files that are used by the triggers and filters workflow
